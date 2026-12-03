@@ -13,3 +13,4 @@
 Edit `src/config.js` to change the names, welcome message, love letter, quiz, reasons, and final message.
 
 The project keeps the existing React/Vite structure and adds an interactive "A little pocket of happiness" surprise section, extra kitten blush reactions, richer animations, and a refreshed visual layer.
+# lovely-website
